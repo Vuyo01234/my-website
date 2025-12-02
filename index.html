@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vuyo Kumalo - Developer & Designer Portfolio</title>
+    <link rel="stylesheet" href="main.css" />
+    <script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">VUYO KUMALO</div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page 1: Cover/Hero -->
+    <section id="home" class="page hero-page">
+      <div class="page-content">
+        <div class="hero-header">
+          <p>VUYO KUMALO • DEVELOPER & DESIGNER</p>
+        </div>
+        <div class="hero-title">
+          <h1>
+            Building <span>bridges</span><br />between creativity<br />and
+            functionality
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 2: About -->
+    <section id="about" class="page about-page">
+      <div class="page-content">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>ABOUT ME</h2>
+            <p>
+              I'm a passionate developer and designer with expertise in creating
+              beautiful, functional digital experiences. With a strong
+              foundation in modern web technologies and a keen eye for design, I
+              bring ideas to life through clean code and thoughtful user
+              experiences.
+            </p>
+            <p>
+              My approach combines technical excellence with creative
+              problem-solving to deliver solutions that not only look great but
+              also provide exceptional value to users and businesses alike.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="content/images/download.jpg" alt="Profile Photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 3: Portfolio -->
+    <section id="portfolio" class="page portfolio-page">
+      <div class="page-content">
+        <h2>PORTFOLIO</h2>
+
+        <!-- Portfolio Sections Container -->
+        <div class="portfolio-container">
+          <!-- Graphic Design Section -->
+          <div class="portfolio-section" id="graphic-design">
+            <div class="section-header">
+              <h3>Graphic Design</h3>
+              <div class="section-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M12 2L2 7V12C2 16.5 4.23 20.68 7.62 23.15L12 21L16.38 23.15C19.77 20.68 22 16.5 22 12V7L12 2Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M9 11L7 13L9 15M15 11L17 13L15 15M12 9L14 17"
+                    stroke="white"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="portfolio-slideshow">
+              <div class="slideshow-controls">
+                <button
+                  class="control-btn prev-btn"
+                  data-section="graphic-design"
+                >
+                  ‹
+                </button>
+                <button
+                  class="control-btn next-btn"
+                  data-section="graphic-design"
+                >
+                  ›
+                </button>
+              </div>
+
+              <div class="portfolio-slides" data-section="graphic-design">
+                <div class="portfolio-slide active">
+                  <div class="project-card">
+                    <img
+                      src="content/gd/1/digifly logo colors.jpg"
+                      alt="Graphic Design Project 1"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Corporate Identity</h4>
+                      <p>
+                        Complete brand identity package including logo,
+                        business-card, and brochure
+                      </p>
+                      <button
+                        class="view-project"
+                        data-image="content/gd/1/digifly logo colors.jpg"
+                      >
+                        View Full Size
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-slide">
+                  <div class="project-card">
+                    <img
+                      src="content/gd/2/letterhead.jpg"
+                      alt="Graphic Design Project 2"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Marketing Materials</h4>
+                      <p>
+                        Professional marketing collateral including brochures,
+                        flyers, and digital assets
+                      </p>
+                      <button
+                        class="view-project"
+                        data-image="content/gd/2/letterhead.jpg"
+                      >
+                        View Full Size
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-slide">
+                  <div class="project-card">
+                    <img
+                      src="content/gd/3/Untitled-5-01.jpg"
+                      alt="Graphic Design Project 3"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Print Design</h4>
+                      <p>
+                        Editorial and print design projects including magazines,
+                        books, and packaging
+                      </p>
+                      <button
+                        class="view-project"
+                        data-image="content/gd/3/Untitled-5-01.jpg"
+                      >
+                        View Full Size
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-indicators">
+                <button
+                  class="indicator active"
+                  data-section="graphic-design"
+                  data-slide="0"
+                ></button>
+                <button
+                  class="indicator"
+                  data-section="graphic-design"
+                  data-slide="1"
+                ></button>
+                <button
+                  class="indicator"
+                  data-section="graphic-design"
+                  data-slide="2"
+                ></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- UI/UX Section -->
+          <div class="portfolio-section" id="ui-ux">
+            <div class="section-header">
+              <h3>UI/UX Design</h3>
+              <div class="section-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path d="M3 3H21V21H3V3Z" fill="currentColor" />
+                  <rect x="7" y="7" width="10" height="10" fill="white" />
+                  <circle cx="12" cy="12" r="3" fill="currentColor" />
+                </svg>
+              </div>
+              <div class="figma-links">
+                <a
+                  href="https://figma.com/@yourusername"
+                  target="_blank"
+                  class="figma-link"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.852 8.98h2.028c.366 0 .712.152.969.413.257.261.399.606.399.968 0 .362-.142.707-.399.968a1.38 1.38 0 01-.969.413h-2.028V8.98zm0 6.54h2.028c1.61 0 2.928-1.298 2.928-2.892 0-1.594-1.318-2.892-2.928-2.892h-2.028v5.784zM12 8.98h2.028c.366 0 .712.152.969.413.257.261.399.606.399.968 0 .362-.142.707-.399.968a1.38 1.38 0 01-.969.413H12V8.98zm0 3.756h2.028c.366 0 .712.152.969.413.257.261.399.606.399.968 0 .362-.142.707-.399.968a1.38 1.38 0 01-.969.413H12v-2.769z"
+                    />
+                  </svg>
+                  View Figma Profile
+                </a>
+              </div>
+            </div>
+
+            <div class="portfolio-slideshow">
+              <div class="slideshow-controls">
+                <button class="control-btn prev-btn" data-section="ui-ux">
+                  ‹
+                </button>
+                <button class="control-btn next-btn" data-section="ui-ux">
+                  ›
+                </button>
+              </div>
+
+              <div class="portfolio-slides" data-section="ui-ux">
+                <div class="portfolio-slide active">
+                  <div class="project-card">
+                    <img
+                      src="content/ui and ux/digifly logo colors.jpg"
+                      alt="UI/UX Project 1"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>DigiFLY computer literacy website</h4>
+                      <p>
+                        Complete desktop app UI/UX design with low and
+                        mid-fidelity designs and prototyping
+                      </p>
+                      <button class="view-project">
+                        <a
+                          href="https://www.figma.com/board/JuZKns7bLzND7G5620Pm2I/low-and-mid-fidelity-designs?t=UZG99rymAlE5zGE5-0"
+                          target="_blank"
+                          >view project</a
+                        >
+                      </button>
+                      <a
+                        href="https://www.figma.com/proto/tVZdITK1GVLr3bHPqga26c/Untitled?t=GNpTKEGiTeDyaSa2-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=1-2&starting-point-node-id=1%3A2"
+                        target="_blank"
+                        class="figma-project-link"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M15.852 8.98h2.028c.366 0 .712.152.969.413.257.261.399.606.399.968 0 .362-.142.707-.399.968a1.38 1.38 0 01-.969.413h-2.028V8.98z"
+                          />
+                        </svg>
+                        View in Figma
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-slide">
+                  <div class="project-card">
+                    <img
+                      src="content/ui and ux/cropped-Pride-Transformation-Transparent-2-scaled-1-162x51.png"
+                      alt="UI/UX Project 2"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Pride transformation Mobile Fitness App</h4>
+                      <p>
+                        Fitness app with good tracking and timeless features
+                      </p>
+                      <button class="view-project">
+                        <a
+                          href="https://www.figma.com/design/C0ukKODgpkQRghAPrAmMtY/Untitled?node-id=0-1&p=f&t=UZG99rymAlE5zGE5-0"
+                          target="_blank"
+                          >View project</a
+                        >
+                      </button>
+                      <a
+                        href="https://www.figma.com/proto/C0ukKODgpkQRghAPrAmMtY/Untitled?node-id=171-840&p=f&t=vdUnTclZCmqdJzYJ-1&scaling=min-zoom&content-scaling=fixed&page-id=171%3A789&starting-point-node-id=171%3A840&show-proto-sidebar=1"
+                        target="_blank"
+                        class="figma-project-link"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M15.852 8.98h2.028c.366 0 .712.152.969.413.257.261.399.606.399.968 0 .362-.142.707-.399.968a1.38 1.38 0 01-.969.413h-2.028V8.98z"
+                          />
+                        </svg>
+                        View in Figma
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-slide">
+                  <div class="project-card">
+                    <img
+                      src="content/ui and ux/Download Coming Soon Text Label Vector Template Design Illustration for free.jpg"
+                      alt="UI/UX Project 3"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Pending Project</h4>
+                      <p>
+                        Project under construction, it will be available to view
+                        once completed
+                      </p>
+                      <!-- <button
+                       class="view-project"
+                        data-image="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                      >
+                        View Full Size
+                      </button>-->
+                      <a
+                        href="https://figma.com/file/example3"
+                        target="_blank"
+                        class="figma-project-link"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M15.852 8.98h2.028c.366 0 .712.152.969.413.257.261.399.606.399.968 0 .362-.142.707-.399.968a1.38 1.38 0 01-.969.413h-2.028V8.98z"
+                          />
+                        </svg>
+                        View in Figma
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-indicators">
+                <button
+                  class="indicator active"
+                  data-section="ui-ux"
+                  data-slide="0"
+                ></button>
+                <button
+                  class="indicator"
+                  data-section="ui-ux"
+                  data-slide="1"
+                ></button>
+                <button
+                  class="indicator"
+                  data-section="ui-ux"
+                  data-slide="2"
+                ></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Development Section -->
+          <div class="portfolio-section" id="web-development">
+            <div class="section-header">
+              <h3>Web Development</h3>
+              <div class="section-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor" />
+                  <path
+                    d="M2 17L12 22L22 17"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    fill="none"
+                  />
+                  <path
+                    d="M2 12L12 17L22 12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="portfolio-slideshow">
+              <div class="slideshow-controls">
+                <button
+                  class="control-btn prev-btn"
+                  data-section="web-development"
+                >
+                  ‹
+                </button>
+                <button
+                  class="control-btn next-btn"
+                  data-section="web-development"
+                >
+                  ›
+                </button>
+              </div>
+
+              <div class="portfolio-slides" data-section="web-development">
+                <div class="portfolio-slide active">
+                  <div class="project-card">
+                    <img
+                      src="content/im/Untitled-2.png"
+                      alt="Web Project 1"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Portfolio website</h4>
+                      <p>
+                        Full stack, portfolio website to showcase body of work
+                        for a Graphic Designer
+                      </p>
+                      <button
+                        class="view-project"
+                        data-image="content/im/Untitled-2.png"
+                      >
+                        View Full Size
+                      </button>
+                      <a
+                        href="https://second-try-out.vercel.app/"
+                        target="_blank"
+                        class="website-link"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M10 6L8.59 7.41L13.17 12L8.59 16.59L10 18L16 12L10 6Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                        Visit Live Site
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-slide">
+                  <div class="project-card">
+                    <img
+                      src="content/im/pic.png"
+                      alt="Web Project 2"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Portfolio Website</h4>
+                      <p>
+                        Portfolio website for a web-development student to use a
+                        cv
+                      </p>
+                      <button
+                        class="view-project"
+                        data-image="content/im/pic.png"
+                      >
+                        View Full Size
+                      </button>
+                      <a
+                        href="https://mini-website-z72r.vercel.app/#"
+                        target="_blank"
+                        class="website-link"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M10 6L8.59 7.41L13.17 12L8.59 16.59L10 18L16 12L10 6Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                        Visit Live Site
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="portfolio-slide">
+                  <div class="project-card">
+                    <img
+                      src="content/im/pic1.png"
+                      alt="Web Project 3"
+                      class="project-image"
+                    />
+                    <div class="project-overlay">
+                      <h4>Insta template</h4>
+                      <p>
+                        Insta layout for a photographer to post their photograps
+                      </p>
+                      <button
+                        class="view-project"
+                        data-image="content/im/pic1.png"
+                      >
+                        View Full Size
+                      </button>
+                      <a
+                        href="https://ig-temp.vercel.app/index.html"
+                        target="_blank"
+                        class="website-link"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M10 6L8.59 7.41L13.17 12L8.59 16.59L10 18L16 12L10 6Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                        Visit Live Site
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-indicators">
+                <button
+                  class="indicator active"
+                  data-section="web-development"
+                  data-slide="0"
+                ></button>
+                <button
+                  class="indicator"
+                  data-section="web-development"
+                  data-slide="1"
+                ></button>
+                <button
+                  class="indicator"
+                  data-section="web-development"
+                  data-slide="2"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 4: Contact -->
+    <section id="contact" class="page contact-page">
+      <div class="page-content">
+        <h2>CONTACT & REFERENCES</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <div class="contact-item">
+              <strong>Email:</strong> vuyokumalo2.o@gmail.com
+            </div>
+            <div class="contact-item"><strong>Phone:</strong> 067 674 5114</div>
+            <div class="contact-item">
+              <strong>Location:</strong> Around Johannesburg, Soweto
+            </div>
+            <div class="social-links">
+              <a href="#">Instagram</a>
+              <a href="#">Facebook</a>
+              <a href="#">Github</a>
+            </div>
+          </div>
+          <div class="references">
+            <h3>Professional References</h3>
+            <div class="reference-item">
+              <p><strong>John Smith</strong></p>
+              <p>Tech Lead at Tech Innovations Inc.</p>
+              <p>john.smith@techinnovations.com</p>
+            </div>
+            <div class="reference-item">
+              <p><strong>Sarah Johnson</strong></p>
+              <p>Creative Director at Digital Solutions</p>
+              <p>sarah.j@digitalsolutions.com</p>
+            </div>
+            <div class="reference-item">
+              <p><strong>Michael Chen</strong></p>
+              <p>Senior Developer at Creative Studio</p>
+              <p>michael.chen@creativestudio.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div class="image-modal" id="imageModal">
+      <div class="modal-content">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <div class="modal-body">
+          <img id="modalImage" src="" alt="Project Full Size" />
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
